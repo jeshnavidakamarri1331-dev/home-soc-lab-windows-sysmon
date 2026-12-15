@@ -10,6 +10,7 @@ This project simulates two common SOC alerts in a controlled lab: repeated faile
 |---|---|
 | Host | Personal Windows laptop, shown as LAB-PC in this report |
 | RAM | 16 GB |
+| Virtualization | Oracle VirtualBox available |
 | Telemetry | Sysmon 15.3, Microsoft Sysinternals |
 | Logs | Windows Security log and Microsoft-Windows-Sysmon/Operational |
 
@@ -25,6 +26,15 @@ This project simulates two common SOC alerts in a controlled lab: repeated faile
 | 22:03:51 | Windows Security | 4625 | Failed logon, bad password |
 | 22:03:58 | Windows Security | 4625 | Failed logon, bad password |
 | 22:04:01 | Windows Security | 4625 | Failed logon, bad password |
+
+### Evidence
+![Lab flow](images/lab-flow.png)
+
+![Failed logon Event ID 4625](images/evidence-4625.png)
+
+![Sysmon encoded PowerShell Event ID 1](images/evidence-sysmon-powershell.png)
+
+Sensitive identifiers in screenshots are blurred irreversibly. Event IDs, times, logon type, failure reason, source, process name, and command pattern remain visible for analysis.
 
 ### Key Evidence
 - Failed logon account: lab user account on LAB-PC
@@ -52,6 +62,13 @@ In a real SOC, repeated 4625 events followed by encoded PowerShell would need in
 | Brute Force | T1110 | Repeated failed logon attempts |
 | PowerShell | T1059.001 | Encoded PowerShell execution |
 | Obfuscated Files or Information | T1027 | Base64 encoded command |
+
+### Repository Structure
+- README.md: project summary and results
+- docs/incident-report.md: triage report
+- docs/detection-queries.md: PowerShell log search queries
+- evidence/README.md: evidence summary and privacy note
+- images/: lab flow diagram and evidence screenshots
 
 ### Skills Demonstrated
 - Windows Event Log analysis
