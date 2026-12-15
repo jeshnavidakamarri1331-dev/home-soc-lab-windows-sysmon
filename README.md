@@ -10,7 +10,6 @@ This project simulates two common SOC alerts in a controlled lab: repeated faile
 |---|---|
 | Host | Personal Windows laptop, shown as LAB-PC in this report |
 | RAM | 16 GB |
-| Virtualization | Oracle VirtualBox available |
 | Telemetry | Sysmon 15.3, Microsoft Sysinternals |
 | Logs | Windows Security log and Microsoft-Windows-Sysmon/Operational |
 
@@ -53,12 +52,6 @@ In a real SOC, repeated 4625 events followed by encoded PowerShell would need in
 | Brute Force | T1110 | Repeated failed logon attempts |
 | PowerShell | T1059.001 | Encoded PowerShell execution |
 | Obfuscated Files or Information | T1027 | Base64 encoded command |
-
-### Repository Structure
-- README.md: project summary and results
-- docs/incident-report.md: triage report
-- docs/detection-queries.md: PowerShell log search queries
-- evidence/README.md: evidence summary and privacy note
 
 ### Skills Demonstrated
 - Windows Event Log analysis
