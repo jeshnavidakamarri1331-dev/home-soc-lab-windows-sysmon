@@ -111,13 +111,6 @@ In a real SOC, repeated 4625 events followed by encoded PowerShell would need in
 | PowerShell | T1059.001 | Encoded PowerShell execution |
 | Obfuscated Files or Information | T1027 | Base64 encoded command |
 
-### Repository Structure
-- README.md: project summary, terminology, evidence captions, and results
-- docs/incident-report.md: triage report
-- docs/detection-queries.md: PowerShell log search queries
-- evidence/README.md: evidence summary and privacy note
-- images/: lab flow diagram and evidence screenshots
-
 ### Skills Demonstrated
 - Windows Event Log analysis
 - Sysmon telemetry review
@@ -127,4 +120,5 @@ In a real SOC, repeated 4625 events followed by encoded PowerShell would need in
 - Clear technical communication for technical and non-technical readers
 
 ### Author
+Jeshnavi Dakamarri
 Cybersecurity graduate focused on SOC operations, threat detection, GRC, and risk-based security awareness.
