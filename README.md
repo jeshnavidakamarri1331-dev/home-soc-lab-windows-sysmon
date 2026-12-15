@@ -120,5 +120,5 @@ In a real SOC, repeated 4625 events followed by encoded PowerShell would need in
 - Clear technical communication for technical and non-technical readers
 
 ### Author
-Jeshnavi Dakamarri
+Jeshnavi Dakamarri, 
 Cybersecurity graduate focused on SOC operations, threat detection, GRC, and risk-based security awareness.
